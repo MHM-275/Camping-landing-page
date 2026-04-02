@@ -1,6 +1,6 @@
 /* HERO SECTION */
 .hero {
-    background-image: url('/coverimage.jpg');
+    background-image: url('coverimage.jpg');
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
